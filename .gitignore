@@ -1,0 +1,55 @@
+# ============================================================
+#  Steam 一键成就工具 —— 只提交「源码 + 文档 + 启动脚本」
+#
+#  ⚠ 注意：.gitignore 里 '#' 只有出现在**行首**才是注释。
+#     写成 `iconcache/   # 图标缓存` 会把整行当成一条规则，等于没写。
+#     所以下面所有说明都单独占一行。
+#
+#  本仓库是**公开**的，提交前请确认没把个人数据带进去。
+# ============================================================
+
+# ---- 本机私有：账号 / 游戏库 / 成就缓存 ----
+# Steam 路径、借用的 dll、备份目录、最近恢复记录
+config.json
+# 游戏中文名缓存
+namecache.json
+# 探测结果（含你的游戏列表与解锁状态）
+probe_cache.json
+# 全球解锁率缓存
+raritycache.json
+# 从 Steam 提取/下载的成就图标
+iconcache/
+# steam_appid.txt + 借来的 steam_api64.dll（Valve 的二进制，不随源码分发）
+runtime/
+
+# ---- 测试用的合成目录 ----
+_saveenv/
+_sectest/
+_compattest/
+
+# ---- 存档备份：这是你自己的游戏存档，绝不能公开 ----
+backups/
+
+# ---- 导入的历史会话记录（含私人对话），仅供本地分析 ----
+_imported_session/
+
+# ---- 构建产物 ----
+dist/
+*.zip
+build_green_log.txt
+screenshot*.png
+zoom-toolbar.png
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
