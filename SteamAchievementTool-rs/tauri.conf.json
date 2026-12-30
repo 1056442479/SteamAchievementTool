@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Steam Achievement Tool",
+  "version": "3.0.0",
+  "identifier": "com.steamachievetool.nexushud",
+  "build": {
+    "frontendDist": "./ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Steam 成就中枢 — NEXUS HUD v3.0",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1060,
+        "minHeight": 680,
+        "center": true,
+        "resizable": true,
+        "decorations": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico"
+    ]
+  }
+}
